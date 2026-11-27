@@ -211,3 +211,6 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("setsid swayosd-server >/tmp/swayosd.log 2>&1")
 	hl.exec_cmd("hypridle")
 end)
+
+-- External application bindings
+require("bindings")
