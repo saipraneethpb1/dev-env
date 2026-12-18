@@ -41,7 +41,7 @@ window#waybar {
 
 #workspaces button {
   background: transparent;
-  color: #7f849c;
+  color: #ffffff;
 
   border: none;
   border-radius: 0;
@@ -51,7 +51,7 @@ window#waybar {
 }
 
 #workspaces button.active {
-  color: #cdd6f4;
+  color: #ffffff;
 }
 
 #workspaces button:hover {
@@ -64,7 +64,7 @@ window#waybar {
    --------------------------------------------------------- */
 
 #clock {
-  color: #a6adc8;
+  color: #ffffff;
   padding: 0 10px;
 }
 
